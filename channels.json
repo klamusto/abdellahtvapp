@@ -1716,12 +1716,11 @@
     "description": "بث مباشر AL GHAD TV",
     "streams": [
       {
-        "quality": "4K",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=543733&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=83505&extension=ts"
+        "quality": "AUTO",
+        "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Al Ghad TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -1928,8 +1927,11 @@
     "description": "بث مباشر HYA TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1211310&extension=ts"
+        "quality": "AUTO",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=187",
+        "source": "iptv-org",
+        "matched_name": "Hya TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -1956,12 +1958,11 @@
     "description": "بث مباشر MEKAMELEEN",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=543730&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22922.ts"
+        "quality": "AUTO",
+        "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Mekameleen TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -1974,12 +1975,11 @@
     "description": "بث مباشر WATAN TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=543650&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22921.ts"
+        "quality": "AUTO",
+        "url": "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Watan TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -2010,28 +2010,11 @@
     "description": "بث مباشر AL HAYAT",
     "streams": [
       {
-        "quality": "4K",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=543686&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=543689&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112718&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78472.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22900.ts"
-      },
-      {
-        "quality": "FHD HEVC",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/219387.ts"
+        "quality": "AUTO",
+        "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Al Hayat TV (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -2192,12 +2175,11 @@
     "description": "بث مباشر MAZZIKA",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=661076&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/152886.ts"
+        "quality": "AUTO",
+        "url": "http://149.100.11.235:8080/Mazzika/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Mazzika (576p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -2264,12 +2246,11 @@
     "description": "بث مباشر ARABICA TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=660250&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22866.ts"
+        "quality": "AUTO",
+        "url": "http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Arabica TV (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -2422,12 +2403,11 @@
     "description": "بث مباشر NILE DRAMA",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=543700&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22953.ts"
+        "quality": "AUTO",
+        "url": "http://185.9.2.18/chid_352/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Nile Drama (576p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -3302,16 +3282,11 @@
     "description": "بث مباشر قناة الجزائر الدولية الإخبارية",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=819617&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/219950.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/444243.ts"
+        "quality": "AUTO",
+        "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8",
+        "source": "iptv-org",
+        "matched_name": "AL24 News",
+        "match_score": 1.0
       }
     ]
   },
@@ -3324,8 +3299,11 @@
     "description": "بث مباشر قناة الحياة الجزائرية",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=84254&extension=ts"
+        "quality": "AUTO",
+        "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Al Hayat TV (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -3454,12 +3432,11 @@
     "description": "بث مباشر قناة البلاد",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=21717&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/34024.ts"
+        "quality": "AUTO",
+        "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "El Bilad TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -3548,12 +3525,11 @@
     "description": "بث مباشر قناة النهار الجديد",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=6717&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22242.ts"
+        "quality": "AUTO",
+        "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Ennahar TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4154,52 +4130,11 @@
     "description": "بث مباشر قناة MBC 5",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=191165&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=189450&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695029&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806720&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=135184&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=90929&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695028&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806733&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/120310.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/21186.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/412350.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/120301.ts"
+        "quality": "AUTO",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "MBC 5 (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4368,12 +4303,11 @@
     "description": "بث مباشر قناة CHADA TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=156567&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/14189.ts"
+        "quality": "AUTO",
+        "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Chada TV (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4550,16 +4484,11 @@
     "description": "بث مباشر قناة 6TER",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936772&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936773&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936774&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "6ter (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4594,16 +4523,11 @@
     "description": "بث مباشر قناة FRANCE 2",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936756&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936757&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936758&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "France 2 (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4616,16 +4540,11 @@
     "description": "بث مباشر قناة FRANCE 3",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936759&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936760&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936761&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "France 3 (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4638,16 +4557,11 @@
     "description": "بث مباشر قناة FRANCE 4",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936762&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936763&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936764&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "France 4 (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4660,16 +4574,11 @@
     "description": "بث مباشر قناة FRANCE 5",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936765&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936766&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936767&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "France 5 (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4682,12 +4591,11 @@
     "description": "بث مباشر قناة GULLI",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941735&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941736&extension=ts"
+        "quality": "AUTO",
+        "url": "http://99.27.51.147:8080/Gulli/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Kids\",Gulli (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4700,16 +4608,11 @@
     "description": "بث مباشر قناة M6",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936775&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936776&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936777&extension=ts"
+        "quality": "AUTO",
+        "url": "http://99.27.51.147:8080/M6/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Entertainment\",M6 HD (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4722,16 +4625,11 @@
     "description": "بث مباشر قناة TF1",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936753&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936754&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936755&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "TF1 (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4744,16 +4642,11 @@
     "description": "بث مباشر قناة TFX",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936782&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936783&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936784&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "TFX (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4766,12 +4659,11 @@
     "description": "بث مباشر قناة TMC",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936791&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936792&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "TMC (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -4850,12 +4742,11 @@
     "description": "بث مباشر قناة FRANCE INFO",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941751&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941752&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Franceinfo (720p)",
+        "match_score": 0.952
       }
     ]
   },
@@ -4934,16 +4825,11 @@
     "description": "بث مباشر قناة LCP",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941779&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941780&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941781&extension=ts"
+        "quality": "AUTO",
+        "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "LCP (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5208,16 +5094,11 @@
     "description": "بث مباشر قناة EUROSPORT 1",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941598&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941596&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941600&extension=ts"
+        "quality": "AUTO",
+        "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Eurosport 1 Czechia",
+        "match_score": 0.952
       }
     ]
   },
@@ -5230,16 +5111,11 @@
     "description": "بث مباشر قناة EUROSPORT 2",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941599&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941597&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941601&extension=ts"
+        "quality": "AUTO",
+        "url": "http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Eurosport 2 Czechia",
+        "match_score": 0.952
       }
     ]
   },
@@ -5252,12 +5128,11 @@
     "description": "بث مباشر قناة GOLF",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941608&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941609&extension=ts"
+        "quality": "AUTO",
+        "url": "https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Golf Channel (Czech Republic)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5332,16 +5207,11 @@
     "description": "بث مباشر قناة AB1",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936940&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936941&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936942&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "AB1 (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5398,16 +5268,11 @@
     "description": "بث مباشر قناة BOOMERANG",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941716&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941717&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941718&extension=ts"
+        "quality": "AUTO",
+        "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Boomerang (France) HD (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5420,16 +5285,11 @@
     "description": "بث مباشر قناة CARTOON NETWORK",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941712&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941713&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941714&extension=ts"
+        "quality": "AUTO",
+        "url": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
+        "source": "iptv-org",
+        "matched_name": "Cartoon Network (Japan) HD",
+        "match_score": 1.0
       }
     ]
   },
@@ -5442,8 +5302,11 @@
     "description": "بث مباشر قناة CARTOONITO",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941715&extension=ts"
+        "quality": "AUTO",
+        "url": "https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Cartoonito HD (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5456,12 +5319,11 @@
     "description": "بث مباشر قناة CRIME DISTRICT",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941628&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941629&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Crime District (540p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5474,12 +5336,11 @@
     "description": "بث مباشر قناة DISNEY CHANNEL",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941695&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941696&extension=ts"
+        "quality": "AUTO",
+        "url": "http://88.212.15.50/live/test_disney/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Disney Channel (Czech Republic)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5492,12 +5353,11 @@
     "description": "بث مباشر قناة DISNEY JUNIOR",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941699&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941700&extension=ts"
+        "quality": "AUTO",
+        "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Disney Junior (Romania) (576i)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5510,8 +5370,11 @@
     "description": "بث مباشر قناة GONG |HEVC|",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936854&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Gong (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5546,16 +5409,11 @@
     "description": "بث مباشر قناة M6 MUSIC",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368973&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368951&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672297&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "M6 Music (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5568,16 +5426,11 @@
     "description": "بث مباشر قناة MANGAS",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941739&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941740&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941741&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Mangas (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5626,12 +5479,11 @@
     "description": "بث مباشر قناة NICKELODEON",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941701&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941702&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Nickelodeon (France) (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5644,16 +5496,11 @@
     "description": "بث مباشر قناة NICKELODEON JUNIOR",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941706&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941707&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941708&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Nickelodeon Junior (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5688,16 +5535,11 @@
     "description": "بث مباشر قناة PARIS PREMIERE",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936928&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936929&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936930&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Paris Premiere (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5772,16 +5614,11 @@
     "description": "بث مباشر قناة RMC DECOUVERTE",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941667&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941668&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=941669&extension=ts"
+        "quality": "AUTO",
+        "url": "https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8",
+        "source": "iptv-org",
+        "matched_name": "RMC Decouverte (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5794,16 +5631,11 @@
     "description": "بث مباشر قناة RMC STORY",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936917&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936918&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936919&extension=ts"
+        "quality": "AUTO",
+        "url": "https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8",
+        "source": "iptv-org",
+        "matched_name": "RMC Story (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5816,16 +5648,11 @@
     "description": "بث مباشر قناة TEVA",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936788&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936789&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=936790&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Teva (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5860,16 +5687,11 @@
     "description": "بث مباشر قناة TRACE LATINA",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368973&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368951&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672297&extension=ts"
+        "quality": "AUTO",
+        "url": "https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Music\",Trace Latina (1080p)",
+        "match_score": 0.957
       }
     ]
   },
@@ -5882,8 +5704,11 @@
     "description": "بث مباشر قناة TRACE URBAN",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806682&extension=ts"
+        "quality": "AUTO",
+        "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Trace Urban (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -5922,16 +5747,11 @@
     "description": "بث مباشر قناة LA 2",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=568963&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=852264&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895543&extension=ts"
+        "quality": "AUTO",
+        "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
+        "source": "iptv-org",
+        "matched_name": "La 2 (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6032,20 +5852,11 @@
     "description": "بث مباشر قناة 24 HORAS",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=852258&extension=ts"
-      },
-      {
-        "quality": "FHD HEVC",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895538&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895759&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895760&extension=ts"
+        "quality": "AUTO",
+        "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
+        "source": "iptv-org",
+        "matched_name": "24 Horas (Spain) (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6080,12 +5891,11 @@
     "description": "بث مباشر قناة DISNEY CHANNEL",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=569055&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897390&extension=ts"
+        "quality": "AUTO",
+        "url": "http://88.212.15.50/live/test_disney/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Disney Channel (Czech Republic)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6098,8 +5908,11 @@
     "description": "بث مباشر قناة DISNEY JUNIOR",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=569053&extension=ts"
+        "quality": "AUTO",
+        "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Disney Junior (Romania) (576i)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6182,16 +5995,11 @@
     "description": "بث مباشر قناة AXN",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895926&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895927&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895928&extension=ts"
+        "quality": "AUTO",
+        "url": "http://170.83.16.50/AXN/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "AXN (Brazil) (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6204,16 +6012,11 @@
     "description": "بث مباشر قناة AXN WHITE",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368973&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368951&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672297&extension=ts"
+        "quality": "AUTO",
+        "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rnd.m3u8",
+        "source": "iptv-org",
+        "matched_name": "AXN White (United States) (576i)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6266,28 +6069,11 @@
     "description": "بث مباشر قناة FOX",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672138&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672135&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672263&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672121&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368957&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368964&extension=ts"
+        "quality": "AUTO",
+        "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "FOX (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6322,16 +6108,11 @@
     "description": "بث مباشر قناة SYFY",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895862&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895863&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895864&extension=ts"
+        "quality": "AUTO",
+        "url": "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "SYFY (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6388,16 +6169,11 @@
     "description": "بث مباشر قناة NICKELODEON",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=569049&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897391&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897392&extension=ts"
+        "quality": "AUTO",
+        "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Kids\",Nickelodeon (Brazil) (480p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6410,16 +6186,11 @@
     "description": "بث مباشر قناة NICK JR",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=569047&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897393&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897394&extension=ts"
+        "quality": "AUTO",
+        "url": "http://102.129.186.182:81/nick/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Nick Jr. (Italy) (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6622,16 +6393,11 @@
     "description": "بث مباشر قناة COMEDY CENTRAL",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=569762&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895931&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895932&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Comedy Central (France) (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6644,16 +6410,11 @@
     "description": "بث مباشر قناة CLAN TV",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897382&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897383&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897384&extension=ts"
+        "quality": "AUTO",
+        "url": "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Clan (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6710,12 +6471,11 @@
     "description": "بث مباشر قناة BOING",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=569059&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897395&extension=ts"
+        "quality": "AUTO",
+        "url": "http://digisat.ddns.net:4022/udp/239.0.5.177:8208",
+        "source": "iptv-org",
+        "matched_name": "Boing (Spain)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6728,16 +6488,11 @@
     "description": "بث مباشر قناة BLAZE",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672279&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672005&extension=ts"
+        "quality": "AUTO",
+        "url": "https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Blaze Live (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -6786,16 +6541,11 @@
     "description": "بث مباشر قناة DMAX",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=569745&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897272&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897273&extension=ts"
+        "quality": "AUTO",
+        "url": "http://90.163.85.113:8093/stream/51/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Lifestyle\",DMAX (Spain)",
+        "match_score": 1.0
       }
     ]
   },
@@ -7020,16 +6770,11 @@
     "description": "بث مباشر قناة HISTORIA",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=587543&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897266&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897267&extension=ts"
+        "quality": "AUTO",
+        "url": "https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Historia (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -7262,16 +7007,11 @@
     "description": "بث مباشر قناة CLASSICA",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672272&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368961&extension=ts"
+        "quality": "AUTO",
+        "url": "https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Classica (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -7416,8 +7156,11 @@
     "description": "بث مباشر قناة DINEY JUNIOR",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=569053&extension=ts"
+        "quality": "AUTO",
+        "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Disney Junior (Romania) (576i)",
+        "match_score": 0.96
       }
     ]
   },
@@ -7514,8 +7257,11 @@
     "description": "بث مباشر قناة EL TORO",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=852386&extension=ts"
+        "quality": "AUTO",
+        "url": "https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "El Toro TV (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -7564,16 +7310,11 @@
     "description": "بث مباشر قناة GOLF",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=587508&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897443&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897444&extension=ts"
+        "quality": "AUTO",
+        "url": "https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Golf Channel (Czech Republic)",
+        "match_score": 1.0
       }
     ]
   },
@@ -7728,16 +7469,11 @@
     "description": "بث مباشر قناة MTV",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=569760&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=896311&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=896312&extension=ts"
+        "quality": "AUTO",
+        "url": "http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "MTV Live (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -7882,16 +7618,11 @@
     "description": "بث مباشر قناة STAR",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=569785&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895923&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895924&extension=ts"
+        "quality": "AUTO",
+        "url": "http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Star Channel (Chile) (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -7904,16 +7635,11 @@
     "description": "بث مباشر قناة TELEMADRID",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=568953&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=852259&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895804&extension=ts"
+        "quality": "AUTO",
+        "url": "https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Telemadrid HD (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -7966,12 +7692,11 @@
     "description": "بث مباشر قناة TRECE",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895807&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895808&extension=ts"
+        "quality": "AUTO",
+        "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Trece (Spain) (576p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -8006,16 +7731,11 @@
     "description": "بث مباشر قناة A punt",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672270&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672282&extension=ts"
+        "quality": "AUTO",
+        "url": "https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8",
+        "source": "iptv-org",
+        "matched_name": "A Punt (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -8192,16 +7912,11 @@
     "description": "بث مباشر قناة EUROSPORT 1",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=587518&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897446&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897447&extension=ts"
+        "quality": "AUTO",
+        "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Eurosport 1 Czechia",
+        "match_score": 0.952
       }
     ]
   },
@@ -8214,16 +7929,11 @@
     "description": "بث مباشر قناة EUROSPORT 2",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=587516&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897448&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897449&extension=ts"
+        "quality": "AUTO",
+        "url": "http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Eurosport 2 Czechia",
+        "match_score": 0.952
       }
     ]
   },
@@ -8338,16 +8048,11 @@
     "description": "بث مباشر قناة Afortunadas TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672272&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672266&extension=ts"
+        "quality": "AUTO",
+        "url": "https://cloudvideo.servers10.com:8081/8108/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Afortunadas TV (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -8382,16 +8087,11 @@
     "description": "بث مباشر قناة Al Jazeera",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=23624&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=6614&extension=ts"
-      },
-      {
-        "quality": "SD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=865230&extension=ts"
+        "quality": "AUTO",
+        "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Al Jazeera (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -8510,16 +8210,11 @@
     "description": "بث مباشر قناة Canal 45 TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672282&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672259&extension=ts"
+        "quality": "AUTO",
+        "url": "https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Canal 45 (576p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -8550,8 +8245,11 @@
     "description": "بث مباشر قناة Canal Parlamento",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=852247&extension=ts"
+        "quality": "AUTO",
+        "url": "https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Canal Parlamento (360p) [Not 24/7]",
+        "match_score": 0.968
       }
     ]
   },
@@ -8630,16 +8328,11 @@
     "description": "بث مباشر قناة Distrito TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672276&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672139&extension=ts"
+        "quality": "AUTO",
+        "url": "https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Distrito TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -8652,16 +8345,11 @@
     "description": "بث مباشر قناة Durangaldeko Telebista",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672275&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672138&extension=ts"
+        "quality": "AUTO",
+        "url": "https://nlb2-live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Durangaldeko Telebista (576p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -8688,8 +8376,11 @@
     "description": "بث مباشر قناة DW English",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=237963&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "DW English (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -8818,16 +8509,11 @@
     "description": "بث مباشر قناة Fuel TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672284&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672126&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "FUEL TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -8968,16 +8654,11 @@
     "description": "بث مباشر قناة Love The Planet",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672277&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672123&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Love The Planet (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9034,12 +8715,11 @@
     "description": "بث مباشر قناة Motorvision TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806684&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1995241&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Motorvision+ (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9086,16 +8766,11 @@
     "description": "بث مباشر قناة Nature Time",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672272&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672293&extension=ts"
+        "quality": "AUTO",
+        "url": "https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "NatureTime (1080p)",
+        "match_score": 0.952
       }
     ]
   },
@@ -9108,16 +8783,11 @@
     "description": "بث مباشر قناة OAN Plus",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672271&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672295&extension=ts"
+        "quality": "AUTO",
+        "url": "https://oan-plus-tcl.amagi.tv/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "OAN Plus (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9152,16 +8822,11 @@
     "description": "بث مباشر قناة Onda Algeciras",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672269&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672291&extension=ts"
+        "quality": "AUTO",
+        "url": "https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Onda Algeciras (576p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9240,12 +8905,11 @@
     "description": "بث مباشر قناة Red Bull TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806674&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1867512&extension=ts"
+        "quality": "AUTO",
+        "url": "https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Red Bull TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9258,16 +8922,11 @@
     "description": "بث مباشر قناة Runtime",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672282&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672292&extension=ts"
+        "quality": "AUTO",
+        "url": "https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Runtime (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9512,16 +9171,11 @@
     "description": "بث مباشر قناة Teleonuba",
     "streams": [
       {
-        "quality": "4K",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=671997&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672271&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
+        "quality": "AUTO",
+        "url": "https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Teleonuba (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9556,16 +9210,11 @@
     "description": "بث مباشر قناة Telesafor",
     "streams": [
       {
-        "quality": "4K",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=671993&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672269&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
+        "quality": "AUTO",
+        "url": "https://video.telesafor.com/hls/video.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Tele Safor (720p) [Not 24/7]",
+        "match_score": 1.0
       }
     ]
   },
@@ -9578,16 +9227,11 @@
     "description": "بث مباشر قناة Telesur",
     "streams": [
       {
-        "quality": "4K",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=671992&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672268&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
+        "quality": "AUTO",
+        "url": "http://181.78.211.244:8005/play/a0cc/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Telesur (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9600,8 +9244,11 @@
     "description": "بث مباشر قناة Trace Urban",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806682&extension=ts"
+        "quality": "AUTO",
+        "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Trace Urban (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9614,16 +9261,11 @@
     "description": "بث مباشر قناة Trailers",
     "streams": [
       {
-        "quality": "4K",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=671987&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672284&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Trailers UK (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9650,16 +9292,11 @@
     "description": "بث مباشر قناة TRT World",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672282&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672027&extension=ts"
+        "quality": "AUTO",
+        "url": "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "TRT World (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9782,16 +9419,11 @@
     "description": "بث مباشر قناة VOTV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672276&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672020&extension=ts"
+        "quality": "AUTO",
+        "url": "https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",VOTV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9804,16 +9436,11 @@
     "description": "بث مباشر قناة WaterBear",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672275&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672037&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "WaterBear (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -9888,16 +9515,11 @@
     "description": "بث مباشر قناة Andromeda",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672271&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672035&extension=ts"
+        "quality": "AUTO",
+        "url": "https://jmp2.uk/plu-6850335b5965a2fd49f7e36d.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Andromeda",
+        "match_score": 1.0
       }
     ]
   },
@@ -10014,16 +9636,11 @@
     "description": "بث مباشر قناة Trailers",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672284&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672021&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Trailers UK (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10058,20 +9675,11 @@
     "description": "بث مباشر قناة Baby Shark TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368968&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=661055&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=661064&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672399&extension=ts"
+        "quality": "AUTO",
+        "url": "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Baby Shark TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10128,16 +9736,11 @@
     "description": "بث مباشر قناة CGTN",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672279&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672030&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "CGTN (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10150,8 +9753,11 @@
     "description": "بث مباشر قناة CGTN Documentary",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=7765&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "CGTN Documentary (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10164,16 +9770,11 @@
     "description": "بث مباشر قناة Deluxe Lounge",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672277&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672029&extension=ts"
+        "quality": "AUTO",
+        "url": "https://jmp2.uk/stvp-CHAJ0500413A",
+        "source": "iptv-org",
+        "matched_name": "Deluxe Lounge (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10208,8 +9809,11 @@
     "description": "بث مباشر قناة FIFA+",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1867514&extension=ts"
+        "quality": "AUTO",
+        "url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "FIFA+ (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10236,16 +9840,11 @@
     "description": "بث مباشر قناة FUEL TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672273&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672045&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "FUEL TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10258,16 +9857,11 @@
     "description": "بث مباشر قناة GLORY Kickboxing",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672272&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672044&extension=ts"
+        "quality": "AUTO",
+        "url": "https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Glory Kickboxing Poland (720p)",
+        "match_score": 0.968
       }
     ]
   },
@@ -10444,12 +10038,11 @@
     "description": "بث مباشر قناة MOTORVISION.TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806684&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1995241&extension=ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Motorvision+ (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10480,16 +10073,11 @@
     "description": "بث مباشر قناة NewsWorld",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672279&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672012&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "NewsWorld (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10546,16 +10134,11 @@
     "description": "بث مباشر قناة NOW Rock",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672276&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=671999&extension=ts"
+        "quality": "AUTO",
+        "url": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "NOW Rock (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10612,16 +10195,11 @@
     "description": "بث مباشر قناة Qello Concerts by Stingray",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672273&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672009&extension=ts"
+        "quality": "AUTO",
+        "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Qello Concerts by Stingray (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10678,12 +10256,11 @@
     "description": "بث مباشر قناة Red Bull TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806674&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1867512&extension=ts"
+        "quality": "AUTO",
+        "url": "https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Red Bull TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10696,16 +10273,11 @@
     "description": "بث مباشر قناة Reuters",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672269&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368973&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Reuters TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10802,16 +10374,11 @@
     "description": "بث مباشر قناة Stingray Naturescape",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672282&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368968&extension=ts"
+        "quality": "AUTO",
+        "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Stingray Naturescape (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -10824,16 +10391,11 @@
     "description": "بث مباشر قناة Stingray: Hitlist",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368973&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368951&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672297&extension=ts"
+        "quality": "AUTO",
+        "url": "https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Stingray Hit List (1080p)",
+        "match_score": 0.97
       }
     ]
   },
@@ -10846,16 +10408,11 @@
     "description": "بث مباشر قناة Stingray: Remember the 80’s",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672280&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368966&extension=ts"
+        "quality": "AUTO",
+        "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Stingray Remember the 80s",
+        "match_score": 0.98
       }
     ]
   },
@@ -10956,16 +10513,11 @@
     "description": "بث مباشر قناة Vevo Pop",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672275&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368961&extension=ts"
+        "quality": "AUTO",
+        "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Vevo Pop (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -11044,16 +10596,11 @@
     "description": "بث مباشر قناة World Poker Tour",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672271&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=672258&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=368957&extension=ts"
+        "quality": "AUTO",
+        "url": "https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8",
+        "source": "iptv-org",
+        "matched_name": "World Poker Tour (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -12760,16 +12307,11 @@
     "description": "بث مباشر قناة TELE MADRID",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=568953&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=852259&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=895804&extension=ts"
+        "quality": "AUTO",
+        "url": "https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Telemadrid HD (1080p)",
+        "match_score": 0.952
       }
     ]
   },
@@ -12782,16 +12324,11 @@
     "description": "بث مباشر قناة TELEDEPORTE",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=587506&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897451&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://kmx-entry.com/play/live.php?mac=00:1A:79:6F:B8:02&stream=897452&extension=ts"
+        "quality": "AUTO",
+        "url": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Teledeporte (720p) [Geo-blocked]",
+        "match_score": 1.0
       }
     ]
   },
@@ -14260,52 +13797,11 @@
     "description": "بث مباشر قناة MBC 5 المغرب العربي",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=189450&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695029&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=191165&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806720&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=90929&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695028&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=135184&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806733&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/120310.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/21186.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/412350.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/120301.ts"
+        "quality": "AUTO",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "MBC 5 (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -14388,56 +13884,11 @@
     "description": "بث مباشر قناة الأفلام والمسلسلات الهندية MBC Bollywood",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=189445&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806712&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=7742&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=70079&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112592&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112737&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/120307.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/64534.ts"
-      },
-      {
-        "quality": "SD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/23074.ts"
-      },
-      {
-        "quality": "FHD HEVC",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/219423.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/342448.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446867.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446866.ts"
+        "quality": "AUTO",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "MBC Bollywood (1080p) [Geo-blocked]",
+        "match_score": 0.96
       }
     ]
   },
@@ -14450,44 +13901,11 @@
     "description": "بث مباشر قناة المسلسلات العربية MBC Drama",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=189442&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695027&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806719&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=7741&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=7236&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695026&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112591&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112736&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806732&extension=ts"
-      },
-      {
-        "quality": "SD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=880188&extension=ts"
+        "quality": "AUTO",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "MBC+ Drama (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -14546,44 +13964,11 @@
     "description": "بث مباشر قناة MBC مصر الترفيهية",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=189443&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695023&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806717&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=7740&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695022&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112590&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112735&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806730&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446821.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446820.ts"
+        "quality": "AUTO",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "MBC Masr (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -14596,56 +13981,11 @@
     "description": "بث مباشر قناة MBC مصر 2",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=189444&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695021&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806716&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=7739&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=70078&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695020&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112589&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112734&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806729&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/120302.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/23071.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446823.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446822.ts"
+        "quality": "AUTO",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "MBC Masr 2 (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -14658,88 +13998,11 @@
     "description": "بث مباشر قناة MBC Drama Plus المشفرة سابقاً",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=437399&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=189448&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695017&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806714&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=21686&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=695016&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112585&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112730&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806727&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/120306.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/23078.ts"
-      },
-      {
-        "quality": "SD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/23073.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/120305.ts"
-      },
-      {
-        "quality": "FHD HEVC",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/219421.ts"
-      },
-      {
-        "quality": "FHD HEVC",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/219420.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/342449.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/342447.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446827.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446826.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446825.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446824.ts"
+        "quality": "AUTO",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "MBC+ Drama (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -14778,36 +14041,11 @@
     "description": "بث مباشر ROTANA COMEDY HD",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=228702&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=6674&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=151664&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112653&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22988.ts"
-      },
-      {
-        "quality": "FHD HEVC",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/219408.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446845.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446844.ts"
+        "quality": "AUTO",
+        "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Rotana Comedy (1080p) [Geo-blocked]",
+        "match_score": 0.96
       }
     ]
   },
@@ -14842,24 +14080,11 @@
     "description": "بث مباشر ROTANA CINEMA KSA HD",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=228701&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=6672&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112657&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446833.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446832.ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Rotana Cinema KSA (540p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -14872,32 +14097,11 @@
     "description": "بث مباشر ROTANA CLASSIC HD",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=228700&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=6670&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112655&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22989.ts"
-      },
-      {
-        "quality": "FHD HEVC",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/219410.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446839.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446838.ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Rotana Classic (540p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -14910,32 +14114,11 @@
     "description": "بث مباشر ROTANA DRAMA HD",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=228698&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=6671&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112652&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22993.ts"
-      },
-      {
-        "quality": "FHD HEVC",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/219413.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446847.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446846.ts"
+        "quality": "AUTO",
+        "url": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Rotana Drama (1080p) [Geo-blocked]",
+        "match_score": 0.957
       }
     ]
   },
@@ -14948,28 +14131,11 @@
     "description": "بث مباشر ROTANA CLIP HD",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=923467&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=923466&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=6668&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112654&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22991.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446879.ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Rotana Clip (540p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -14982,24 +14148,11 @@
     "description": "بث مباشر ROTANA KHALIJIA HD",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=228699&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=38589&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112651&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22992.ts"
-      },
-      {
-        "quality": "FHD HEVC",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/219412.ts"
+        "quality": "AUTO",
+        "url": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Rotana Khalijia (1080p) [Geo-blocked]",
+        "match_score": 0.966
       }
     ]
   },
@@ -15012,32 +14165,11 @@
     "description": "بث مباشر ROTANA MUSIC HD",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=228697&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=6669&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112648&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22994.ts"
-      },
-      {
-        "quality": "FHD HEVC",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/219411.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446878.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/446877.ts"
+        "quality": "AUTO",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Rotana Music",
+        "match_score": 1.0
       }
     ]
   },
@@ -15476,16 +14608,11 @@
     "description": "بث مباشر ANIMAL PLANET",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1356726&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112708&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806639&extension=ts"
+        "quality": "AUTO",
+        "url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Animal Planet (United States) (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -15718,20 +14845,11 @@
     "description": "بث مباشر DISNEY CHANNEL",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=925283&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112687&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806701&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/342361.ts"
+        "quality": "AUTO",
+        "url": "http://88.212.15.50/live/test_disney/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Disney Channel (Czech Republic)",
+        "match_score": 1.0
       }
     ]
   },
@@ -15958,28 +15076,11 @@
     "description": "بث مباشر قناة AL JAZEERA",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=6614&extension=ts"
-      },
-      {
-        "quality": "SD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=865230&extension=ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/227352.ts"
-      },
-      {
-        "quality": "FHD HEVC",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/219432.ts"
-      },
-      {
-        "quality": "FHD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/23064.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/23063.ts"
+        "quality": "AUTO",
+        "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Al Jazeera (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -16028,16 +15129,11 @@
     "description": "بث مباشر قناة AL HADATH",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=7801&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112719&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/23061.ts"
+        "quality": "AUTO",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Al Hadath (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -16068,8 +15164,11 @@
     "description": "بث مباشر قناة AL IRAQIYA NEWS",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=83517&extension=ts"
+        "quality": "AUTO",
+        "url": "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Al Iraqia News (720p)",
+        "match_score": 0.966
       }
     ]
   },
@@ -16082,16 +15181,11 @@
     "description": "بث مباشر قناة AL GHAD",
     "streams": [
       {
-        "quality": "4K",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=543733&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=83505&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/23052.ts"
+        "quality": "AUTO",
+        "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Al Ghad TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -16126,16 +15220,11 @@
     "description": "بث مباشر قناة AL SHARQIYA NEWS",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=912385&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112707&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/158021.ts"
+        "quality": "AUTO",
+        "url": "https://indexforce.com/newshighres/mystream/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Al Sharqiya News (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -16148,20 +15237,11 @@
     "description": "بث مباشر قناة AL IRAQIA NEWS",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=83517&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/227347.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22862.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/158035.ts"
+        "quality": "AUTO",
+        "url": "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Al Iraqia News (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -16218,8 +15298,11 @@
     "description": "بث مباشر ATFAL & MAWAHEB",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=661061&extension=ts"
+        "quality": "AUTO",
+        "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Atfal & Mawaheb TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -16254,28 +15337,11 @@
     "description": "بث مباشر CARTOON NETWORK",
     "streams": [
       {
-        "quality": "FHD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=587333&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1387909&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1141553&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112694&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806638&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/157936.ts"
+        "quality": "AUTO",
+        "url": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
+        "source": "iptv-org",
+        "matched_name": "Cartoon Network (Japan) HD",
+        "match_score": 1.0
       }
     ]
   },
@@ -16542,8 +15608,11 @@
     "description": "بث مباشر TELETUBBIES",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1387894&extension=ts"
+        "quality": "AUTO",
+        "url": "https://dv8lsrd8fecw9.cloudfront.net/master.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Teletubbies (720p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -17050,12 +16119,11 @@
     "description": "بث مباشر TAHA",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=587332&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/23002.ts"
+        "quality": "AUTO",
+        "url": "https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Taha TV (576p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -17122,8 +16190,11 @@
     "description": "بث مباشر KOOGI TV",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=587327&extension=ts"
+        "quality": "AUTO",
+        "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Koogi TV (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -17674,16 +16745,11 @@
     "description": "بث مباشر BAHRAIN QURAN",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=2074228&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22783.ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/157899.ts"
+        "quality": "AUTO",
+        "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Bahrain Quran (720p) [Not 24/7]",
+        "match_score": 0.96
       }
     ]
   },
@@ -17774,12 +16840,11 @@
     "description": "بث مباشر AL ISTIQAMA TV HD",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=660194&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/22803.ts"
+        "quality": "AUTO",
+        "url": "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Alistiqama TV (576p)",
+        "match_score": 0.952
       }
     ]
   },
@@ -17842,8 +16907,11 @@
     "description": "بث مباشر قناة ASHARQ DISCOVERY",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112706&extension=ts"
+        "quality": "AUTO",
+        "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Asharq Discovery (1080p)",
+        "match_score": 1.0
       }
     ]
   },
@@ -17856,12 +16924,11 @@
     "description": "بث مباشر قناة ASHARQ DOCUMENTARY",
     "streams": [
       {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=2112705&extension=ts"
-      },
-      {
-        "quality": "HD",
-        "url": "http://titanplus.xyz/play/live.php?mac=00:1A:79:FD:3F:15&stream=1806680&extension=ts"
+        "quality": "AUTO",
+        "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
+        "source": "iptv-org",
+        "matched_name": "Asharq Documentary (1080p)",
+        "match_score": 1.0
       }
     ]
   },
